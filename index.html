@@ -103,7 +103,7 @@
                 grid-template-columns: repeat(4, minmax(0, 1fr));
                 grid-template-rows: repeat(4, minmax(0, 1fr));
                 gap: 6px;
-                width: min(100%, clamp(430px, 65svh, 560px));
+                width: min(100%, clamp(420px, 63svh, 544px));
                 aspect-ratio: 1;
                 margin: 0 auto 1.75rem;
                 padding: 14px;
@@ -214,6 +214,10 @@
                 background: rgba(22, 22, 31, 0.85);
                 box-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
                 transition: border-color 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            #status:is(.turn-x, .turn-o) {
+                font-size: clamp(1rem, 2.5vw, 1.35rem);
             }
 
             #status .status-win-img {
