@@ -217,7 +217,7 @@
             }
 
             #status:is(.turn-x, .turn-o) {
-                font-size: clamp(1rem, 2.5vw, 1.35rem);
+                font-size: clamp(0.98rem, 2.4vw, 1.29rem);
             }
 
             #status .status-win-img {
@@ -266,6 +266,8 @@
             #status.result-win,
             #status.result-win-x,
             #status.result-win-o {
+                font-size: clamp(1rem, 2.4vw, 1.25rem);
+                padding: 0.5em 0.85em;
                 border-color: var(--dr-gold);
                 color: var(--dr-gold);
                 text-shadow: 0 0 20px rgba(255, 217, 61, 0.5);
